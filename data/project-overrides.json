@@ -37,18 +37,6 @@
       "#00f0ff"
     ]
   },
-  "MDCN-Military-Distributed-Communication-Network-": {
-    "tags": [
-      "distributed",
-      "fault-tolerant"
-    ],
-    "architecture": "Discovery → Mesh → Encrypt → Route",
-    "quip": "If one node gets wiped out, the topology doesn't flinch. As intended.",
-    "colors": [
-      "#ff007f",
-      "#ffe600"
-    ]
-  },
   "SyncStream": {
     "tags": [
       "gstreamer",
@@ -60,32 +48,6 @@
     "colors": [
       "#ff9500",
       "#ff2d55"
-    ]
-  },
-  "Project_RedTooth": {
-    "tags": [
-      "bluetooth",
-      "rust",
-      "systems"
-    ],
-    "architecture": "Rust API → FFI → C++ Win32 → BT Stack",
-    "quip": "Making Bluetooth slightly less painful, one memory-safe FFI at a time.",
-    "colors": [
-      "#5ac8fa",
-      "#af52de"
-    ]
-  },
-  "NexLog-Network-Extractor-And-Logger": {
-    "tags": [
-      "pcap",
-      "entropy",
-      "100k-pps"
-    ],
-    "architecture": "Raw Socket → Parse → Entropy → Alert",
-    "quip": "100K packets/sec with zero drops. Shannon would approve.",
-    "colors": [
-      "#34c759",
-      "#30d158"
     ]
   },
   "DirectoryNator": {
@@ -190,6 +152,44 @@
     "colors": [
       "#ff9500",
       "#ff3b30"
+    ]
+  },
+  "MDCN": {
+    "tags": [
+      "distributed",
+      "fault-tolerant"
+    ],
+    "architecture": "Discovery → Mesh → Encrypt → Route",
+    "quip": "If one node gets wiped out, the topology doesn't flinch. As intended.",
+    "colors": [
+      "#ff007f",
+      "#ffe600"
+    ]
+  },
+  "Project RedTooth": {
+    "tags": [
+      "bluetooth",
+      "rust",
+      "systems"
+    ],
+    "architecture": "Rust API → FFI → C++ Win32 → BT Stack",
+    "quip": "Making Bluetooth slightly less painful, one memory-safe FFI at a time.",
+    "colors": [
+      "#5ac8fa",
+      "#af52de"
+    ]
+  },
+  "NexLog": {
+    "tags": [
+      "pcap",
+      "entropy",
+      "100k-pps"
+    ],
+    "architecture": "Raw Socket → Parse → Entropy → Alert",
+    "quip": "100K packets/sec with zero drops. Shannon would approve.",
+    "colors": [
+      "#34c759",
+      "#30d158"
     ]
   }
 }
