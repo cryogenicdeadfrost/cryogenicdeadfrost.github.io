@@ -1,8 +1,8 @@
 # Abhradeep Basak
 
-**Computer Scientist & Researcher · M1 Informatics (MoSIG) · Grenoble INP – Université Grenoble Alpes**
+**Computer Scientist & Researcher · M2 Informatics (MoSIG) · Grenoble INP – Université Grenoble Alpes**
 
-I work across computer science research, systems programming, quantum communications, applied cryptography, and security engineering.
+My interests include core computer science, programming languages, algorithms, high-performance systems, quantum communications, and applied security. I enjoy connecting research questions with careful implementations.
 
 [GitHub](https://github.com/cryogenicdeadfrost) · [LinkedIn](https://www.linkedin.com/in/abhradeep-basak-11a1a0255/) · [Email](mailto:abhradeepbasak03@gmail.com)
 
@@ -27,47 +27,60 @@ IEEE CONNeCt 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document
 **Adaptive Feedback Architecture for Stabilizing SNSPDs in TF-QKD Networks Using an SDQN Control Plane**  
 IEEE Transactions on Quantum Engineering · Under Review
 
-## Projects
+## Selected projects
+
+### ox_simd_json
+Pure OxCaml SIMD JSON parser with AVX2/SSE4.2 scanning, strict validation, low-allocation cursors, and NDJSON streaming. The repository documents scanner throughput up to 3.4 GB/s on its benchmark machine.
+
+[Repository](https://github.com/cryogenicdeadfrost/ox_simd_json)
+
+### obook
+Zero-dependency OCaml Level-3 limit order book and market microstructure library with fixed-point arithmetic, exchange order semantics, ITCH 5.0 codecs, streaming statistics, invariant auditing, and randomized fuzzing.
+
+[Repository](https://github.com/cryogenicdeadfrost/obook)
 
 ### TinyMoE
-Compact GPT-2-style Sparse Mixture-of-Experts Transformer implemented from scratch in C.
+Compact GPT-style sparse Mixture-of-Experts transformer implemented from scratch in C, including attention, top-k routing, training, checkpointing, and inference.
 
 [Repository](https://github.com/cryogenicdeadfrost/tinymoe.c)
 
+### MERET
+Local-first YouTube Music and YouTube history analysis. Imports Google Takeout data in the browser, computes temporal and sequence analyses, and exports playlists without uploading the personal history.
+
+[Repository](https://github.com/cryogenicdeadfrost/meret)
+
+### SonicBridge
+Rust audio relay for desktop-to-Raspberry-Pi playback using Opus over UDP, jitter buffering, multi-node forwarding, and optional authenticated encryption.
+
+[Repository](https://github.com/cryogenicdeadfrost/Sonic_Bridge)
+
+### nimtls
+Self-contained Nim TLS library and CLI built around BearSSL, with a Sans-I/O engine, sync/async clients and servers, OS trust-store loading, and C ABI. Current BearSSL backend supports TLS 1.0–1.2, not TLS 1.3.
+
+[Repository](https://github.com/cryogenicdeadfrost/nimtls)
+
+### Ronin Bar
+Native Rust top bar and taskbar replacement for Windows 10/11, with launcher, dock, calendar, quick settings, notifications, and themes.
+
+[Repository](https://github.com/cryogenicdeadfrost/Ronin-bar)
+
+### ddpm.zig
+Single-file Zig CPU implementation of a denoising diffusion probabilistic model, including a U-Net, reverse sampling, SIMD-oriented kernels, training/evaluation, and visualization output.
+
+[Repository](https://github.com/cryogenicdeadfrost/ddpm.zig)
+
 ### ThreatWeave
-High-throughput network intrusion detection system combining an OCaml 5 control layer with low-level C packet-processing paths.
+OCaml 5 and C network intrusion detection system with a low-level packet path, stateful threat tracking, and ClickHouse telemetry.
 
 [Repository](https://github.com/cryogenicdeadfrost/ThreatWeave)
 
-### PoisonIvy
-Configurable dataset-poisoning utility for adversarial machine-learning experiments and IDS benchmarking.
+### Quartz
+Full-stack OCaml framework for reactive UI, server rendering, SQL, WebSockets, SSE, and WebGL2/WebGPU, accompanied by a documentation portal and sandbox.
 
-[Repository](https://github.com/cryogenicdeadfrost/PoisonIvy)
+[Framework](https://github.com/cryogenicdeadfrost/quartz) · [Showcase](https://github.com/cryogenicdeadfrost/quartz-pages)
 
-### MDCN
-Local role-based communication simulation built around Solidity smart contracts and a React frontend.
-
-[Repository](https://github.com/cryogenicdeadfrost/MDCN-Military-Distributed-Communication-Network-)
-
-### SyncStream
-Security-oriented control layer for multi-device video systems using authenticated encryption, payload validation, replay protection, and secure command handling.
-
-[Repository](https://github.com/cryogenicdeadfrost/SyncStream-Encrypted-Multi-Device-CCTV-Protocol)
-
-### Project RedTooth
-Windows Bluetooth management utility combining a C++20 Win32 layer with a Rust frontend through C-compatible FFI.
-
-[Repository](https://github.com/cryogenicdeadfrost/Project_RedTooth)
-
-### NexLog
-Lightweight network-flow monitoring service using raw socket inspection, structured flow records, DNS extraction, telemetry, and heuristic anomaly detection.
-
-[Repository](https://github.com/cryogenicdeadfrost/NexLog-Network-Extractor-And-Logger)
-
-### DirectoryNator
-Filesystem inventory and traversal utility supporting breadth-first search, depth-first search, Trie-based traversal, and multithreaded scanning.
-
-[Repository](https://github.com/cryogenicdeadfrost/DirectoryNator)
+### More work
+[PoisonIvy](https://github.com/cryogenicdeadfrost/PoisonIvy) · [SyncStream](https://github.com/cryogenicdeadfrost/SyncStream-Encrypted-Multi-Device-CCTV-Protocol) · [Project RedTooth](https://github.com/cryogenicdeadfrost/Project_RedTooth) · [NexLog](https://github.com/cryogenicdeadfrost/NexLog-Network-Extractor-And-Logger) · [MDCN](https://github.com/cryogenicdeadfrost/MDCN-Military-Distributed-Communication-Network-) · [DirectoryNator](https://github.com/cryogenicdeadfrost/DirectoryNator)
 
 ## Experience
 
