@@ -2,254 +2,389 @@
   {
     "name": "tinymoe.c",
     "url": "https://github.com/cryogenicdeadfrost/tinymoe.c",
-    "description": "Bare-metal Sparse Mixture-of-Experts transformer in C99.",
-    "details": "A bare-metal, dependency-free Sparse Mixture-of-Experts transformer written entirely in C99.",
+    "description": "Bare-metal GPT-style sparse Mixture-of-Experts transformer implemented from scratch in C.",
+    "details": "Bare-metal GPT-style sparse Mixture-of-Experts transformer implemented from scratch in C.",
+    "language_line": "C / OpenMP",
     "languages": [
       {
         "name": "C",
-        "bytes": 95,
-        "percent": 95
-      },
-      {
-        "name": "C++",
-        "bytes": 5,
-        "percent": 5
+        "bytes": 1,
+        "percent": 100
       }
     ],
-    "language_line": "C · C++",
     "tags": [
+      "transformers",
       "sparse-moe",
-      "systems-ml",
-      "bare-metal"
+      "from-scratch"
     ],
     "architecture": "Tokenizer → Embed → Gating → Top-K Experts → Output",
-    "quip": "No frameworks. No excuses. Just raw malloc, cache lines, and ambition.",
+    "quip": "No frameworks. Just routing, gradients, and memory.",
     "accent": "#ff3b30",
     "secondary": "#ff9500"
   },
   {
     "name": "ThreatWeave",
     "url": "https://github.com/cryogenicdeadfrost/ThreatWeave",
-    "description": "High-throughput OCaml/C NIDS with hybrid DNN-GNN detection.",
-    "details": "High-throughput Network Intrusion Detection System coupling functional OCaml 5 multicore domain orchestrators with low-level C fast-paths.",
+    "description": "Network intrusion detection system combining an OCaml control layer and low-level C packet processing.",
+    "details": "Network intrusion detection system combining an OCaml control layer and low-level C packet processing.",
+    "language_line": "OCaml 5 / C",
     "languages": [
       {
-        "name": "OCaml",
-        "bytes": 55,
-        "percent": 55
-      },
-      {
-        "name": "C",
-        "bytes": 45,
-        "percent": 45
+        "name": "OCaml 5",
+        "bytes": 1,
+        "percent": 100
       }
     ],
-    "language_line": "OCaml · C",
     "tags": [
-      "nids",
-      "dnn-gnn",
-      "ieee"
+      "network-security",
+      "ocaml",
+      "packet-processing"
     ],
-    "architecture": "Packets → C Fast-Path → DNN-GNN → OCaml Orchestrator",
-    "quip": "99.64% accuracy. The remaining 0.36% keeps me awake in the lab.",
+    "architecture": "Packets → C Fast-Path → Detection → OCaml Orchestrator",
+    "quip": "Keep the fast path small and the detection logic explicit.",
     "accent": "#00f0ff",
     "secondary": "#7c3aed"
   },
   {
     "name": "PoisonIvy",
     "url": "https://github.com/cryogenicdeadfrost/PoisonIvy",
-    "description": "Adversarial dataset poisoning framework for ML security research.",
-    "details": "A configurable dataset-poisoning utility for adversarial machine-learning experiments and IDS benchmarking.",
+    "description": "Configurable dataset-poisoning utility for adversarial machine-learning experiments and IDS benchmarking.",
+    "details": "Configurable dataset-poisoning utility for adversarial machine-learning experiments and IDS benchmarking.",
+    "language_line": "C++ / ML security",
     "languages": [
       {
         "name": "C++",
-        "bytes": 100,
+        "bytes": 1,
         "percent": 100
       }
     ],
-    "language_line": "C++",
     "tags": [
       "adversarial-ml",
-      "poisoning"
+      "datasets"
     ],
-    "architecture": "Dataset → Corrupt → Perturb → Evaluate",
-    "quip": "Teaching neural nets that their training data is actively hostile.",
+    "architecture": "Dataset → Corruption → Mutation → Evaluation",
+    "quip": "Controlled corruption for adversarial ML experiments.",
     "accent": "#39ff14",
     "secondary": "#00f0ff"
   },
   {
     "name": "MDCN-Military-Distributed-Communication-Network-",
     "url": "https://github.com/cryogenicdeadfrost/MDCN-Military-Distributed-Communication-Network-",
-    "description": "Distributed communication network simulation.",
-    "details": "A local role-based communication simulation built around Solidity smart contracts and a React frontend.",
+    "description": "Local role-based communication simulation built around smart contracts and a React frontend.",
+    "details": "Local role-based communication simulation built around smart contracts and a React frontend.",
+    "language_line": "Solidity / React",
     "languages": [
       {
         "name": "Solidity",
-        "bytes": 70,
-        "percent": 70
-      },
-      {
-        "name": "JavaScript",
-        "bytes": 30,
-        "percent": 30
+        "bytes": 1,
+        "percent": 100
       }
     ],
-    "language_line": "Solidity · JavaScript",
     "tags": [
-      "distributed",
-      "fault-tolerant"
+      "distributed-systems",
+      "smart-contracts"
     ],
-    "architecture": "Discovery → Mesh → Encrypt → Route",
-    "quip": "If one node gets wiped out, the topology doesn't flinch. As intended.",
+    "architecture": "Roles → Commands → Contract Validation → Frontend",
+    "quip": "Model the roles. Verify the commands.",
     "accent": "#ff007f",
     "secondary": "#ffe600"
   },
   {
     "name": "SyncStream-Encrypted-Multi-Device-CCTV-Protocol",
     "url": "https://github.com/cryogenicdeadfrost/SyncStream-Encrypted-Multi-Device-CCTV-Protocol",
-    "description": "Encrypted, low-latency multi-camera streaming system.",
-    "details": "A security-oriented control layer for multi-device video systems using authenticated encryption, payload validation, replay protection, and secure command handling.",
+    "description": "Encrypted control protocol for multi-device video systems with AES-256-GCM, payload validation, replay protection, clock-skew checks, and security tests.",
+    "details": "Encrypted control protocol for multi-device video systems with AES-256-GCM, payload validation, replay protection, clock-skew checks, and security tests.",
+    "language_line": "C++20 / OpenSSL",
     "languages": [
       {
-        "name": "C++",
-        "bytes": 80,
-        "percent": 80
-      },
-      {
-        "name": "C",
-        "bytes": 20,
-        "percent": 20
+        "name": "C++20",
+        "bytes": 1,
+        "percent": 100
       }
     ],
-    "language_line": "C++ · C",
     "tags": [
-      "gstreamer",
-      "srtp",
-      "low-latency"
+      "protocol-design",
+      "cryptography",
+      "c++"
     ],
-    "architecture": "Cameras → GStreamer → SRTP → TLS Sync",
-    "quip": "End-to-end encrypted, pthreads-isolated, clean valgrind memcheck.",
+    "architecture": "Authenticated Payload → Replay Checks → Secure Command",
+    "quip": "Authenticated commands, replay checks, predictable failure.",
     "accent": "#ff9500",
     "secondary": "#ff2d55"
   },
   {
     "name": "Project_RedTooth",
     "url": "https://github.com/cryogenicdeadfrost/Project_RedTooth",
-    "description": "Native Rust/C++ Bluetooth orchestration suite.",
-    "details": "A Windows Bluetooth management utility separating native device operations from application-level logic.",
+    "description": "Windows Bluetooth utility separating native Win32 operations from a Rust application layer through C-compatible FFI.",
+    "details": "Windows Bluetooth utility separating native Win32 operations from a Rust application layer through C-compatible FFI.",
+    "language_line": "Rust / C++20",
     "languages": [
       {
         "name": "Rust",
-        "bytes": 60,
-        "percent": 60
-      },
-      {
-        "name": "C++",
-        "bytes": 40,
-        "percent": 40
+        "bytes": 1,
+        "percent": 100
       }
     ],
-    "language_line": "Rust · C++",
     "tags": [
-      "bluetooth",
-      "rust",
-      "systems"
+      "windows",
+      "ffi",
+      "bluetooth"
     ],
-    "architecture": "Rust API → FFI → C++ Win32 → BT Stack",
-    "quip": "Making Bluetooth slightly less painful, one memory-safe FFI at a time.",
+    "architecture": "Rust API → FFI → C++ Win32 → Bluetooth",
+    "quip": "Native Windows integration behind a safer FFI boundary.",
     "accent": "#5ac8fa",
     "secondary": "#af52de"
   },
   {
     "name": "NexLog-Network-Extractor-And-Logger",
     "url": "https://github.com/cryogenicdeadfrost/NexLog-Network-Extractor-And-Logger",
-    "description": "Raw-socket network flow sensor with entropy-based detection.",
-    "details": "A lightweight network-flow monitoring service using raw socket inspection, structured flow records, DNS extraction, telemetry, and heuristic anomaly detection.",
+    "description": "Network-flow monitor and telemetry extractor for TCP, UDP, and ICMP, with DNS extraction, JSON Lines output, and heuristic anomaly indicators.",
+    "details": "Network-flow monitor and telemetry extractor for TCP, UDP, and ICMP, with DNS extraction, JSON Lines output, and heuristic anomaly indicators.",
+    "language_line": "C",
     "languages": [
       {
         "name": "C",
-        "bytes": 100,
+        "bytes": 1,
         "percent": 100
       }
     ],
-    "language_line": "C",
     "tags": [
-      "pcap",
-      "entropy",
-      "100k-pps"
+      "networking",
+      "telemetry",
+      "nids"
     ],
-    "architecture": "Raw Socket → Parse → Entropy → Alert",
-    "quip": "100K packets/sec with zero drops. Shannon would approve.",
+    "architecture": "Flows → DNS / Entropy → Telemetry → Alerts",
+    "quip": "Turn packet activity into inspectable telemetry.",
     "accent": "#34c759",
     "secondary": "#30d158"
   },
   {
     "name": "DirectoryNator",
     "url": "https://github.com/cryogenicdeadfrost/DirectoryNator",
-    "description": "Filesystem inventory and traversal utility.",
-    "details": "A standard-library filesystem inventory and traversal utility supporting breadth-first search, depth-first search, Trie-based traversal, and multithreaded scanning.",
+    "description": "Filesystem inventory and traversal utility with BFS, DFS, Trie-based indexing, multithreaded scanning, and JSON summaries.",
+    "details": "Filesystem inventory and traversal utility with BFS, DFS, Trie-based indexing, multithreaded scanning, and JSON summaries.",
+    "language_line": "Python",
     "languages": [
       {
         "name": "Python",
-        "bytes": 100,
+        "bytes": 1,
         "percent": 100
       }
     ],
-    "language_line": "Python",
     "tags": [
       "filesystem",
-      "io",
-      "syscalls"
+      "parallelism"
     ],
-    "architecture": "Syscalls → Scanner → Index → Output",
-    "quip": "Because waiting for standard recursive tools is a waste of CPU cycles.",
+    "architecture": "Traversal → Indexing → Parallel Scan → Output",
+    "quip": "Traversal strategies made explicit and measurable.",
     "accent": "#bf5af2",
     "secondary": "#64d2ff"
   },
   {
     "name": "quartz",
     "url": "https://github.com/cryogenicdeadfrost/quartz",
-    "description": "Full-stack web framework for OCaml.",
-    "details": "Quartz is a full-stack OCaml framework for reactive UI, server rendering, parameterized SQL, WebSocket and SSE streams, and 3D WebGL2/WebGPU scenes in one type-checked codebase.",
+    "description": "Full-stack OCaml framework for reactive UI, server rendering, SQL, WebSockets, SSE, and WebGL2/WebGPU.",
+    "details": "Full-stack OCaml framework for reactive UI, server rendering, SQL, WebSockets, SSE, and WebGL2/WebGPU.",
+    "language_line": "OCaml",
     "languages": [
       {
         "name": "OCaml",
-        "bytes": 100,
+        "bytes": 1,
         "percent": 100
       }
     ],
-    "language_line": "OCaml",
     "tags": [
-      "ocaml",
-      "web-framework",
-      "webgpu"
+      "programming-languages",
+      "webgpu",
+      "framework"
     ],
     "architecture": "Core → Runtime → Server → Browser",
-    "quip": "Because apparently OCaml needed a full-stack web framework.",
-    "accent": "#00f0ff",
-    "secondary": "#39ff14"
+    "quip": "A full-stack experiment in OCaml.",
+    "accent": "#ff3b30",
+    "secondary": "#ff9500"
   },
   {
     "name": "quartz-pages",
     "url": "https://github.com/cryogenicdeadfrost/quartz-pages",
-    "description": "Quartz docs, showcase and full-stack sandbox.",
-    "details": "A standalone documentation portal, component studio, multi-renderer explorer, and interactive full-stack sandbox built against the released Quartz OCaml framework.",
+    "description": "Documentation portal, component studio, renderer explorer, and interactive sandbox for the Quartz framework.",
+    "details": "Documentation portal, component studio, renderer explorer, and interactive sandbox for the Quartz framework.",
+    "language_line": "OCaml",
     "languages": [
       {
         "name": "OCaml",
-        "bytes": 100,
+        "bytes": 1,
         "percent": 100
       }
     ],
-    "language_line": "OCaml",
     "tags": [
       "ocaml",
-      "docs",
-      "full-stack"
+      "documentation",
+      "sandbox"
     ],
     "architecture": "Docs → Components → Sandbox → Deploy",
-    "quip": "The framework needed a website. Naturally, it got an entire sandbox.",
-    "accent": "#ff007f",
+    "quip": "A framework deserves a working sandbox.",
+    "accent": "#00f0ff",
     "secondary": "#7c3aed"
+  },
+  {
+    "name": "obook",
+    "url": "https://github.com/cryogenicdeadfrost/obook",
+    "description": "Zero-dependency Level-3 limit order book with fixed-point arithmetic, exchange order semantics, ITCH 5.0 codecs, market microstructure statistics, audi…",
+    "details": "Zero-dependency Level-3 limit order book with fixed-point arithmetic, exchange order semantics, ITCH 5.0 codecs, market microstructure statistics, auditing, and fuzzing.",
+    "language_line": "OCaml",
+    "languages": [
+      {
+        "name": "OCaml",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "order-book",
+      "fixed-point",
+      "market-microstructure"
+    ],
+    "architecture": "Orders → Matching → Trades → Streaming Statistics",
+    "quip": "Fixed-point prices. No floating-point surprises.",
+    "accent": "#39ff14",
+    "secondary": "#00f0ff"
+  },
+  {
+    "name": "ox_simd_json",
+    "url": "https://github.com/cryogenicdeadfrost/ox_simd_json",
+    "description": "Pure OxCaml SIMD JSON parser with vectorized scanning, strict JSON and UTF-8 validation, low-allocation cursors, and NDJSON streaming.",
+    "details": "Pure OxCaml SIMD JSON parser with vectorized scanning, strict JSON and UTF-8 validation, low-allocation cursors, and NDJSON streaming.",
+    "language_line": "OxCaml",
+    "languages": [
+      {
+        "name": "OxCaml",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "oxcaml",
+      "simd",
+      "zero-allocation"
+    ],
+    "architecture": "SIMD Scan → Structural Index → Validation → Cursor",
+    "quip": "Let the garbage collector take the day off.",
+    "accent": "#ff007f",
+    "secondary": "#ffe600"
+  },
+  {
+    "name": "Sonic_Bridge",
+    "url": "https://github.com/cryogenicdeadfrost/Sonic_Bridge",
+    "description": "Desktop-to-Raspberry-Pi audio relay using Opus over UDP, jitter buffering, multi-node forwarding, and optional authenticated encryption.",
+    "details": "Desktop-to-Raspberry-Pi audio relay using Opus over UDP, jitter buffering, multi-node forwarding, and optional authenticated encryption.",
+    "language_line": "Rust",
+    "languages": [
+      {
+        "name": "Rust",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "rust",
+      "audio",
+      "networking"
+    ],
+    "architecture": "System Loopback → Opus → UDP → Raspberry Pi",
+    "quip": "A networked audio cable, with fewer cables.",
+    "accent": "#ff9500",
+    "secondary": "#ff2d55"
+  },
+  {
+    "name": "nimtls",
+    "url": "https://github.com/cryogenicdeadfrost/nimtls",
+    "description": "Self-contained TLS library and CLI with a Sans-I/O engine, synchronous and asynchronous clients and servers, OS trust-store loading, and a C ABI. BearS…",
+    "details": "Self-contained TLS library and CLI with a Sans-I/O engine, synchronous and asynchronous clients and servers, OS trust-store loading, and a C ABI. BearSSL currently supports TLS 1.0–1.2, not TLS 1.3.",
+    "language_line": "Nim / BearSSL",
+    "languages": [
+      {
+        "name": "Nim",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "nim",
+      "bearssl",
+      "tls"
+    ],
+    "architecture": "TLS Engine → BearSSL → Socket Adapters → C ABI",
+    "quip": "One Sans-I/O engine. Several ways to connect.",
+    "accent": "#5ac8fa",
+    "secondary": "#af52de"
+  },
+  {
+    "name": "meret",
+    "url": "https://github.com/cryogenicdeadfrost/meret",
+    "description": "Local-first YouTube Music history analysis with browser-side Takeout import, temporal and sequence analytics, clustering, and playlist export.",
+    "details": "Local-first YouTube Music history analysis with browser-side Takeout import, temporal and sequence analytics, clustering, and playlist export.",
+    "language_line": "TypeScript / React",
+    "languages": [
+      {
+        "name": "TypeScript",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "local-first",
+      "youtube-music",
+      "data-analysis"
+    ],
+    "architecture": "Takeout → Web Worker → Catalogue → Analysis → Export",
+    "quip": "Your listening history stays on your machine.",
+    "accent": "#34c759",
+    "secondary": "#30d158"
+  },
+  {
+    "name": "Ronin-bar",
+    "url": "https://github.com/cryogenicdeadfrost/Ronin-bar",
+    "description": "Native Windows top bar and taskbar replacement with launcher, dock, calendar, quick settings, notifications, and themes.",
+    "details": "Native Windows top bar and taskbar replacement with launcher, dock, calendar, quick settings, notifications, and themes.",
+    "language_line": "Rust",
+    "languages": [
+      {
+        "name": "Rust",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "rust",
+      "windows",
+      "desktop"
+    ],
+    "architecture": "Win32 Integration → Rust App → Dock + System Controls",
+    "quip": "A taskbar replacement that knows its place.",
+    "accent": "#bf5af2",
+    "secondary": "#64d2ff"
+  },
+  {
+    "name": "ddpm.zig",
+    "url": "https://github.com/cryogenicdeadfrost/ddpm.zig",
+    "description": "Single-file CPU denoising diffusion model with U-Net, reverse sampling, SIMD-oriented kernels, training and evaluation, and visualization output.",
+    "details": "Single-file CPU denoising diffusion model with U-Net, reverse sampling, SIMD-oriented kernels, training and evaluation, and visualization output.",
+    "language_line": "Zig",
+    "languages": [
+      {
+        "name": "Zig",
+        "bytes": 1,
+        "percent": 100
+      }
+    ],
+    "tags": [
+      "zig",
+      "diffusion",
+      "simd"
+    ],
+    "architecture": "Noise Schedule → U-Net → Reverse Sampling → Image",
+    "quip": "Diffusion models, down to the CPU.",
+    "accent": "#ff3b30",
+    "secondary": "#ff9500"
   }
 ]
