@@ -1,11 +1,11 @@
 {
-  "name": "Abhradeep Basak — Security Researcher",
+  "name": "Abhradeep Basak — Computer Science Researcher",
   "short_name": "AB Research",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#06090e",
   "theme_color": "#06090e",
-  "description": "Personal research portfolio of Abhradeep Basak — Security Researcher & Systems Engineer.",
+  "description": "Personal portfolio of Abhradeep Basak, M2 Informatics student at Grenoble INP – Université Grenoble Alpes. Research, programming languages, systems, and quantum communications.",
   "icons": [
     {
       "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2306090e'/><text y='.75em' x='.2em' font-size='70'>⚡</text></svg>",
@@ -14,4 +14,3 @@
     }
   ]
 }
-
