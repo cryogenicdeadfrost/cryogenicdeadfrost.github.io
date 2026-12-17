@@ -12,6 +12,13 @@
     "Kheimon-A-Weather-Predicting-Program",
     "DirectoryNator",
     "quartz",
-    "quartz-pages"
+    "quartz-pages",
+    "obook",
+    "ox_simd_json",
+    "Sonic_Bridge",
+    "nimtls",
+    "meret",
+    "Ronin-bar",
+    "ddpm.zig"
   ]
 }
