@@ -1,10 +1,195 @@
 {
-"TinyMoE":{"tags":["sparse-moe","systems-ml","bare-metal"],"architecture":"Tokenizer → Embed → Gating → Top-K Experts → Output","quip":"No frameworks. No excuses. Just raw malloc, cache lines, and ambition.","colors":["#ff3b30","#ff9500"]},
-"ThreatWeave":{"tags":["nids","dnn-gnn","ieee"],"architecture":"Packets → C Fast-Path → DNN-GNN → OCaml Orchestrator","quip":"99.64% accuracy. The remaining 0.36% keeps me awake in the lab.","colors":["#00f0ff","#7c3aed"]},
-"PoisonIvy":{"tags":["adversarial-ml","poisoning"],"architecture":"Dataset → Corrupt → Perturb → Evaluate","quip":"Teaching neural nets that their training data is actively hostile.","colors":["#39ff14","#00f0ff"]},
-"MDCN-Military-Distributed-Communication-Network-":{"tags":["distributed","fault-tolerant"],"architecture":"Discovery → Mesh → Encrypt → Route","quip":"If one node gets wiped out, the topology doesn't flinch. As intended.","colors":["#ff007f","#ffe600"]},
-"SyncStream":{"tags":["gstreamer","srtp","low-latency"],"architecture":"Cameras → GStreamer → SRTP → TLS Sync","quip":"End-to-end encrypted, pthreads-isolated, clean valgrind memcheck.","colors":["#ff9500","#ff2d55"]},
-"Project_RedTooth":{"tags":["bluetooth","rust","systems"],"architecture":"Rust API → FFI → C++ Win32 → BT Stack","quip":"Making Bluetooth slightly less painful, one memory-safe FFI at a time.","colors":["#5ac8fa","#af52de"]},
-"NexLog-Network-Extractor-And-Logger":{"tags":["pcap","entropy","100k-pps"],"architecture":"Raw Socket → Parse → Entropy → Alert","quip":"100K packets/sec with zero drops. Shannon would approve.","colors":["#34c759","#30d158"]},
-"DirectoryNator":{"tags":["filesystem","io","syscalls"],"architecture":"Syscalls → Scanner → Index → Output","quip":"Because waiting for standard recursive tools is a waste of CPU cycles.","colors":["#bf5af2","#64d2ff"]}
+  "TinyMoE": {
+    "tags": [
+      "sparse-moe",
+      "systems-ml",
+      "bare-metal"
+    ],
+    "architecture": "Tokenizer → Embed → Gating → Top-K Experts → Output",
+    "quip": "No frameworks. No excuses. Just raw malloc, cache lines, and ambition.",
+    "colors": [
+      "#ff3b30",
+      "#ff9500"
+    ]
+  },
+  "ThreatWeave": {
+    "tags": [
+      "nids",
+      "dnn-gnn",
+      "ieee"
+    ],
+    "architecture": "Packets → C Fast-Path → DNN-GNN → OCaml Orchestrator",
+    "quip": "99.64% accuracy. The remaining 0.36% keeps me awake in the lab.",
+    "colors": [
+      "#00f0ff",
+      "#7c3aed"
+    ]
+  },
+  "PoisonIvy": {
+    "tags": [
+      "adversarial-ml",
+      "poisoning"
+    ],
+    "architecture": "Dataset → Corrupt → Perturb → Evaluate",
+    "quip": "Teaching neural nets that their training data is actively hostile.",
+    "colors": [
+      "#39ff14",
+      "#00f0ff"
+    ]
+  },
+  "MDCN-Military-Distributed-Communication-Network-": {
+    "tags": [
+      "distributed",
+      "fault-tolerant"
+    ],
+    "architecture": "Discovery → Mesh → Encrypt → Route",
+    "quip": "If one node gets wiped out, the topology doesn't flinch. As intended.",
+    "colors": [
+      "#ff007f",
+      "#ffe600"
+    ]
+  },
+  "SyncStream": {
+    "tags": [
+      "gstreamer",
+      "srtp",
+      "low-latency"
+    ],
+    "architecture": "Cameras → GStreamer → SRTP → TLS Sync",
+    "quip": "End-to-end encrypted, pthreads-isolated, clean valgrind memcheck.",
+    "colors": [
+      "#ff9500",
+      "#ff2d55"
+    ]
+  },
+  "Project_RedTooth": {
+    "tags": [
+      "bluetooth",
+      "rust",
+      "systems"
+    ],
+    "architecture": "Rust API → FFI → C++ Win32 → BT Stack",
+    "quip": "Making Bluetooth slightly less painful, one memory-safe FFI at a time.",
+    "colors": [
+      "#5ac8fa",
+      "#af52de"
+    ]
+  },
+  "NexLog-Network-Extractor-And-Logger": {
+    "tags": [
+      "pcap",
+      "entropy",
+      "100k-pps"
+    ],
+    "architecture": "Raw Socket → Parse → Entropy → Alert",
+    "quip": "100K packets/sec with zero drops. Shannon would approve.",
+    "colors": [
+      "#34c759",
+      "#30d158"
+    ]
+  },
+  "DirectoryNator": {
+    "tags": [
+      "filesystem",
+      "io",
+      "syscalls"
+    ],
+    "architecture": "Syscalls → Scanner → Index → Output",
+    "quip": "Because waiting for standard recursive tools is a waste of CPU cycles.",
+    "colors": [
+      "#bf5af2",
+      "#64d2ff"
+    ]
+  },
+  "obook": {
+    "tags": [
+      "ocaml",
+      "order-book",
+      "market-microstructure"
+    ],
+    "architecture": "Orders → Matching → Trades → Streaming Statistics",
+    "quip": "Fixed-point prices. No floating-point surprises.",
+    "colors": [
+      "#ffe600",
+      "#ff9500"
+    ]
+  },
+  "ox_simd_json": {
+    "tags": [
+      "oxcaml",
+      "simd",
+      "zero-allocation"
+    ],
+    "architecture": "SIMD Scan → Structural Index → Strict Validation → Cursor",
+    "quip": "Let the garbage collector take the day off.",
+    "colors": [
+      "#39ff14",
+      "#00f0ff"
+    ]
+  },
+  "Sonic_Bridge": {
+    "tags": [
+      "rust",
+      "audio",
+      "networking"
+    ],
+    "architecture": "System Loopback → Opus → UDP → Raspberry Pi → Bluetooth",
+    "quip": "A networked audio cable, with fewer cables.",
+    "colors": [
+      "#00f0ff",
+      "#7c3aed"
+    ]
+  },
+  "nimtls": {
+    "tags": [
+      "nim",
+      "bearssl",
+      "tls"
+    ],
+    "architecture": "TLS Engine → BearSSL → Socket Adapters → C ABI",
+    "quip": "One Sans-I/O engine. Several ways to connect.",
+    "colors": [
+      "#5ac8fa",
+      "#7c3aed"
+    ]
+  },
+  "meret": {
+    "tags": [
+      "local-first",
+      "youtube-music",
+      "data-analysis"
+    ],
+    "architecture": "Takeout → Web Worker → Catalogue → Analysis → Export",
+    "quip": "Your watch history stays on your machine.",
+    "colors": [
+      "#ff007f",
+      "#7c3aed"
+    ]
+  },
+  "Ronin-bar": {
+    "tags": [
+      "rust",
+      "windows",
+      "desktop"
+    ],
+    "architecture": "Win32 Integration → Rust App → Dock + System Controls",
+    "quip": "A taskbar replacement that knows its place.",
+    "colors": [
+      "#ff0055",
+      "#ffe600"
+    ]
+  },
+  "ddpm.zig": {
+    "tags": [
+      "zig",
+      "diffusion",
+      "simd"
+    ],
+    "architecture": "Noise Schedule → U-Net → Reverse Sampling → Image",
+    "quip": "Diffusion models, down to the CPU.",
+    "colors": [
+      "#ff9500",
+      "#ff3b30"
+    ]
+  }
 }
