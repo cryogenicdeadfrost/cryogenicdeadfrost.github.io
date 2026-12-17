@@ -76,11 +76,8 @@
 
 <h2 id="l-about">About</h2>
 <p>
-Graduate student in Informatics at Grenoble INP – Université Grenoble Alpes. My work spans computer science research, quantum communication systems, low-level software, and practical security.
-My work focuses on hardware-aware security architectures: adaptive control of superconducting single-photon
-detectors for Twin-Field QKD, lightweight authentication for UAV swarms, and hybrid DNN&ndash;GNN intrusion
-detection systems. I am interested in bridging theoretical security guarantees with real-world system
-constraints through algorithmic control, cryptographic engineering, and scalable network defense.
+M2 Informatics student at Grenoble INP – Université Grenoble Alpes. My interests include core computer science, programming languages, algorithm design, high-performance systems, quantum communications, and applied security.
+My research interests include programming-language implementation, high-performance runtimes, quantum communications, networked systems, and security. I enjoy working across abstraction levels, from algorithms and formal models to careful implementations.
 </p>
 
 <h2 id="l-education">Education</h2>
@@ -146,54 +143,83 @@ GPA: <b>8.46 / 10</b>
 <div data-projects="normal">
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/tinymoe.c">TinyMoE</a> (C, OpenMP)</h3>
-<p>A compact GPT-2-style Sparse Mixture-of-Experts Transformer implemented from scratch in C. The implementation includes self-attention, a learned top-k gating network, sparse expert routing, auxiliary load-balancing loss, backpropagation, Adam optimization, checkpoint serialization, and inference. The project is intentionally framework-independent and is designed to expose the underlying mechanics of sparse Transformer training at the systems level.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/ox_simd_json" target="_blank" rel="noopener noreferrer">ox_simd_json</a> (OxCaml)</h3>
+<p>Pure OxCaml SIMD JSON parser with vectorized scanning, strict JSON/UTF-8 validation, low-allocation cursors, and NDJSON streaming.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/ThreatWeave">ThreatWeave</a> (OCaml 5, C)</h3>
-<p>A high-throughput network intrusion detection system combining an OCaml 5 control layer with low-level C packet-processing paths. The system uses C-side packet buffering, OCaml ctypes integration, allocation-conscious threat matching, and GADT-based state tracking to model multi-stage attack lifecycles. Detection data is propagated asynchronously to ClickHouse for storage and analysis.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/obook" target="_blank" rel="noopener noreferrer">obook</a> (OCaml)</h3>
+<p>Zero-dependency Level-3 limit order book with fixed-point arithmetic, exchange order semantics, ITCH 5.0 codecs, market microstructure statistics, auditing, and fuzzing.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/PoisonIvy">PoisonIvy</a> (C++17)</h3>
-<p>A configurable dataset-poisoning utility for adversarial machine-learning experiments and IDS benchmarking. It performs streaming CSV mutation and injection without loading complete datasets into memory, supports inject, mutate, label-flip, and mixed poisoning modes, and uses JSON profiles to control mutation parameters. The implementation also provides optional custom mutation plugins and configurable performance controls.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/meret" target="_blank" rel="noopener noreferrer">MERET</a> (TypeScript, React)</h3>
+<p>Local-first YouTube Music history analysis with browser-side Takeout import, temporal and sequence analytics, clustering, and playlist export.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/MDCN-Military-Distributed-Communication-Network-">MDCN</a> (Solidity, JavaScript, React)</h3>
-<p>A local role-based communication simulation built around Solidity smart contracts and a React frontend. The system models strategic, operational, and tactical communication layers with on-chain role enforcement, command creation and acknowledgement, intelligence exchange, field-data records, and message-state tracking. Hardhat provides the local execution and deployment environment for repeatable protocol testing.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/Sonic_Bridge" target="_blank" rel="noopener noreferrer">SonicBridge</a> (Rust)</h3>
+<p>Desktop-to-Raspberry-Pi audio relay using Opus over UDP, jitter buffering, multi-node forwarding, and optional authenticated encryption.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/SyncStream-Encrypted-Multi-Device-CCTV-Protocol">SyncStream</a> (C++20, OpenSSL)</h3>
-<p>A security-oriented control layer for multi-device video systems. It implements AES-256-GCM authenticated encryption, strict payload validation, secure memory cleansing, command-envelope middleware, replay protection, clock-skew checks, and negative security tests for tampering and replay. The project also includes a CLI, mobile bridge example, and deployment documentation for Linux/WSL environments.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/nimtls" target="_blank" rel="noopener noreferrer">nimtls</a> (Nim, BearSSL)</h3>
+<p>Self-contained TLS library and CLI with a Sans-I/O engine, synchronous and asynchronous clients and servers, OS trust-store loading, and a C ABI. BearSSL currently supports TLS 1.0–1.2, not TLS 1.3.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/Project_RedTooth">Project RedTooth</a> (C++20, Rust)</h3>
-<p>A Windows Bluetooth management utility separating native device operations from application-level logic. A C++20 static library interfaces with Win32 Bluetooth APIs for discovery, pairing state, radio management, and connection handling, while a Rust frontend communicates through a C-compatible FFI layer. The design includes threaded scanning, exponential backoff, permission validation, connection pooling, and event-driven state handling.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/Ronin-bar" target="_blank" rel="noopener noreferrer">Ronin Bar</a> (Rust, Windows)</h3>
+<p>Native Windows top bar and taskbar replacement with launcher, dock, calendar, quick settings, notifications, and themes.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/NexLog-Network-Extractor-And-Logger">NexLog</a> (C, Windows)</h3>
-<p>A lightweight network-flow monitoring service using raw socket inspection. It aggregates TCP, UDP, and ICMP traffic into structured flow records, tracks protocol and TCP-flag behavior, measures timing and payload entropy, extracts DNS queries, and emits JSON Lines telemetry. It also provides configurable rotation, remote synchronization, and heuristic anomaly detection for use as a lightweight NIDS data-collection layer.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/ddpm.zig" target="_blank" rel="noopener noreferrer">ddpm.zig</a> (Zig)</h3>
+<p>Single-file CPU denoising diffusion model with U-Net, reverse sampling, SIMD-oriented kernels, training and evaluation, and visualization output.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/DirectoryNator">DirectoryNator</a> (Python)</h3>
-<p>A standard-library filesystem inventory and traversal utility supporting breadth-first search, depth-first search, Trie-based traversal, and multithreaded scanning. It benchmarks thread configurations, reports files-per-second and runtime, produces machine-readable JSON summaries, and supports scheduled automation for repeated filesystem health or IT-security scans.</p>
-</div>
-
-
-<div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/quartz">quartz</a> (OCaml)</h3>
-<p>Full-stack OCaml web framework for reactive UI, server rendering, SQL, WebSockets, SSE, and WebGL2/WebGPU without a separate JavaScript build pipeline.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/tinymoe.c" target="_blank" rel="noopener noreferrer">TinyMoE</a> (C, OpenMP)</h3>
+<p>GPT-style sparse Mixture-of-Experts transformer implemented from scratch, including attention, expert routing, training, checkpointing, and inference.</p>
 </div>
 
 <div class="proj">
-<h3><a href="https://github.com/cryogenicdeadfrost/quartz-pages">quartz-pages</a> (OCaml)</h3>
-<p>Documentation portal, component studio, multi-renderer explorer, and full-stack sandbox built against the Quartz OCaml framework.</p>
+<h3><a href="https://github.com/cryogenicdeadfrost/ThreatWeave" target="_blank" rel="noopener noreferrer">ThreatWeave</a> (OCaml 5, C)</h3>
+<p>Network intrusion detection system combining an OCaml control layer and low-level C packet processing, stateful threat tracking, and ClickHouse telemetry.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/quartz" target="_blank" rel="noopener noreferrer">Quartz</a> (OCaml)</h3>
+<p>Full-stack OCaml framework for reactive UI, server rendering, SQL, WebSockets, SSE, and WebGL2/WebGPU.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/PoisonIvy" target="_blank" rel="noopener noreferrer">PoisonIvy</a> (C++17)</h3>
+<p>Configurable dataset poisoning utility for adversarial ML experiments and IDS benchmarking.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/SyncStream-Encrypted-Multi-Device-CCTV-Protocol" target="_blank" rel="noopener noreferrer">SyncStream</a> (C++20, OpenSSL)</h3>
+<p>Encrypted control protocol for multi-device video systems with AES-256-GCM, payload validation, replay protection, clock-skew checks, and security tests.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/Project_RedTooth" target="_blank" rel="noopener noreferrer">Project RedTooth</a> (Rust, C++20)</h3>
+<p>Windows Bluetooth utility separating native Win32 operations from a Rust application layer through C-compatible FFI.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/NexLog-Network-Extractor-And-Logger" target="_blank" rel="noopener noreferrer">NexLog</a> (C)</h3>
+<p>Network-flow monitor and telemetry extractor for TCP, UDP, and ICMP, with DNS extraction, JSON Lines output, and heuristic anomaly indicators.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/MDCN-Military-Distributed-Communication-Network-" target="_blank" rel="noopener noreferrer">MDCN</a> (Solidity, React)</h3>
+<p>Local role-based communication simulation using smart contracts and a React frontend.</p>
+</div>
+
+<div class="proj">
+<h3><a href="https://github.com/cryogenicdeadfrost/DirectoryNator" target="_blank" rel="noopener noreferrer">DirectoryNator</a> (Python)</h3>
+<p>Filesystem inventory and traversal utility with BFS, DFS, Trie-based indexing, multithreaded scanning, and JSON summaries.</p>
 </div>
 
 </div><!-- projects-normal-end -->
