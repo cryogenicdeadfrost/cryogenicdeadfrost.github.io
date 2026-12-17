@@ -15,8 +15,7 @@ COLORS=[("#ff3b30","#ff9500"),("#00f0ff","#7c3aed"),("#39ff14","#00f0ff"),("#ff0
 def get(path):
     req=urllib.request.Request("https://api.github.com"+path)
     req.add_header("Accept","application/vnd.github+json")
-    req.add_header("X-GitHub-Api-Version","2026-03-10")
-    req.add_header("User-Agent","portfolio-sync")
+        req.add_header("User-Agent","portfolio-sync")
     if TOKEN: req.add_header("Authorization","Bearer "+TOKEN)
     with urllib.request.urlopen(req,timeout=20) as r: return json.loads(r.read().decode())
 
@@ -28,7 +27,7 @@ def repos():
         if not batch: break
         out += batch
         page += 1
-    return [r for r in out if r["name"] not in {"cryogenicdeadfrost","cryogenicdeadfrost.github.io"} and not r.get("fork") and not r.get("archived") and r.get("visibility")=="public"]
+    return [r for r in out if r["name"] not in {"cryogenicdeadfrost","cryogenicdeadfrost.github.io"} and not r.get("fork") and not r.get("archived") and (r.get("visibility")=="public" or (r.get("visibility") is None and not r.get("private", True)))]
 
 def state(rs):
     return {r["name"]:{"updated_at":r.get("updated_at",""),"pushed_at":r.get("pushed_at","")} for r in rs}
