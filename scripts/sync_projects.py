@@ -15,6 +15,7 @@ COLORS=[("#ff3b30","#ff9500"),("#00f0ff","#7c3aed"),("#39ff14","#00f0ff"),("#ff0
 def get(path):
     req=urllib.request.Request("https://api.github.com"+path)
     req.add_header("Accept","application/vnd.github+json")
+    req.add_header("X-GitHub-Api-Version","2022-11-28")
     req.add_header("User-Agent","portfolio-sync")
     if TOKEN: req.add_header("Authorization","Bearer "+TOKEN)
     with urllib.request.urlopen(req,timeout=20) as r: return json.loads(r.read().decode())
